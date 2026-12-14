@@ -22,4 +22,4 @@
 - Corpus : 26 documents générés et indexés (267 chunks) dans la base SQLite de démo.
 - Benchmark réel (mode léger) : results/benchmark.{json,csv} + evaluation_report.md.
 - Smoke test HTTP réel : login, /health, /ready, dashboard (26 docs / 267 chunks), search, ask avec citation [1], refus propre sans sources, filtrage CONFIDENTIAL pour Employee.
-- Docker : `docker compose config` validé ; build backend en cours/vérifié séparément (image lourde torch — voir rapport final).
+- Docker : build vérifié (backend torch CPU-only 2,95 Go, frontend 74,7 Mo) ; `docker compose up` E2E vérifié — Postgres healthy, migrations Alembic OK, seed+indexation Chroma dans le conteneur, login/search/ask avec citations et refus OK, frontend nginx 200 + proxy API OK. Stack laissée en marche sur les ports 8000/5173.
