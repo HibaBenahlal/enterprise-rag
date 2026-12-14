@@ -1,0 +1,35 @@
+FAQ Finance et notes de frais
+Atlas Technologies — société fictive (projet de démonstration Enterprise RAG)
+Département propriétaire : Direction Financière (Finance)
+Niveau de confidentialité : INTERNAL  |  Version : 1.5  |  Langue : fr  |  Effective depuis le 1er mars 2025
+Document entièrement fictif, créé pour la démonstration du projet Enterprise RAG d'Atlas Technologies (société fictive située à Casablanca, Maroc).
+
+# Notes de frais : l'essentiel
+
+« Comment déclarer un frais ? » Créez la note dans l'outil financier dès la dépense, joignez le justificatif numérisé et transmettez à votre manager sous quinze jours. « Quels barèmes ? » Repas en déplacement : 120 MAD/jour ; hébergement : 650 MAD/nuit maximum. « Et les justificatifs ? » Facture obligatoire au-delà de 200 MAD, et toujours pour l'hôtel.
+
+« Ma note est rejetée, que faire ? » Corrigez les lignes signalées et resoumettez ; en cas de désaccord persistant, contactez la comptabilité sous sept jours.
+
+# Déplacements professionnels
+
+« Faut-il un ordre de mission ? » Oui, au moins dix jours avant le départ pour le Maroc, trente jours pour l'étranger proche. « Puis-je réserver moi-même ? » Non : passez par l'agence référencée via le service Administration, sauf urgence validée.
+
+« À quel moment suis-je remboursé ? » À la paie suivant la validation comptable, si la note est complète et conforme.
+
+# Achats et fournisseurs
+
+« Seuil de validation d'un achat ? » Moins de 5 000 MAD : manager ; 5 000 à 50 000 MAD : direction de pôle avec devis comparés ; au-delà de 50 000 MAD : appel d'offres avec trois devis minimum. « Et pour le matériel informatique ? » Passez par le ticket helpdesk dédié.
+
+Les achats fractionnés pour contourner un seuil sont interdits et détectés par les contrôles comptables.
+
+# Avances et cartes professionnelles
+
+« Puis-je demander une avance ? » Pour les missions de plus de trois jours, sur demande validée dix jours avant le départ. « Carte professionnelle : quelles règles ? » Usage strictement professionnel, justificatifs sous sept jours, aucune dépense personnelle.
+
+Les transactions sans justificatif bloquent la carte jusqu'à régularisation.
+
+# Contacts et mise à jour
+
+Comptabilité : finance@atlas.ma (fictif, démonstration). Cette FAQ, version 1.5 du 1er mars 2025, est maintenue par la Direction Financière et actualisée après chaque évolution de barèmes.
+
+Les questions urgentes de paiement fournisseur sont traitées en priorité par la trésorerie, sur signalement du manager.

@@ -1,0 +1,53 @@
+Guide VPN et accès distant sécurisé
+Atlas Technologies — société fictive (projet de démonstration Enterprise RAG)
+Département propriétaire : Département Informatique (Informatique (IT))
+Niveau de confidentialité : INTERNAL  |  Version : 1.6  |  Langue : fr  |  Effective depuis le 1er janvier 2025
+Document entièrement fictif, créé pour la démonstration du projet Enterprise RAG d'Atlas Technologies (société fictive située à Casablanca, Maroc).
+
+# Pourquoi le VPN AtlasNet
+
+AtlasNet chiffre vos communications entre votre poste et les systèmes d'Atlas Technologies lorsque vous travaillez hors des bureaux. Sans VPN, un réseau Wi-Fi public ou domestique compromis peut exposer vos identifiants et vos documents. Le VPN est obligatoire pour accéder à AtlasDocs, aux serveurs de développement et à la messagerie depuis l'extérieur.
+
+Le VPN personnel ou gratuit est interdit sur le poste professionnel : il contourne nos contrôles de sécurité et peut lui-même être malveillant. Seul le client AtlasNet homologué est autorisé.
+
+# Prérequis et première connexion
+
+Avant la première connexion, vérifiez que votre application d'authentification multifactorielle est enrôlée et fonctionnelle. Lancez le client AtlasNet, connectez-vous avec votre compte @atlas.ma, puis validez la demande MFA sur votre second appareil.
+
+La première connexion peut prendre quelques minutes (profil et certificats). En cas d'échec répété, contactez le helpdesk avec le message d'erreur exact.
+
+# Bonnes pratiques au quotidien
+
+Connectez le VPN dès le début de votre session et avant d'ouvrir AtlasDocs ou les applications internes. Verrouillez votre poste dès la moindre absence. Évitez les réseaux Wi-Fi ouverts sans VPN, notamment dans les transports et les cafés.
+
+Déconnectez-vous du VPN en fin de journée si vous n'en avez plus l'usage, sans jamais travailler sur des ressources internes hors tunnel.
+
+# En télétravail
+
+En télétravail, le VPN est requis pour les applications internes ; la messagerie et AtlasTime restent accessibles via le portail sécurisé avec MFA. Votre espace de travail à domicile doit rester confidentiel : aucun écran visible par des tiers pendant les sessions sensibles.
+
+Les incidents réseau domestiques récurrents sont traités par votre fournisseur d'accès ; le helpdesk peut vous aider à diagnostiquer côté poste.
+
+# En déplacement
+
+À l'étranger, certains réseaux d'hôtel filtrent les VPN : connectez-vous dès votre arrivée pour vérifier l'accès et contactez le support si un blocage persiste. Évitez les ordinateurs publics pour accéder à vos comptes professionnels.
+
+En cas de perte ou de vol, appelez immédiatement le helpdesk pour suspendre l'accès VPN et les sessions ouvertes.
+
+# Dépannage courant
+
+« Le VPN se déconnecte sans cesse » : vérifiez la stabilité de votre connexion et redémarrez le client une fois. « Erreur MFA » : attendez trente secondes, vérifiez l'heure de votre téléphone (synchronisation), puis réessayez ; après trois échecs, contactez le support.
+
+« Accès refusé à un dossier » : le VPN fonctionne mais vos droits ne couvrent pas la ressource : ouvrez un ticket en indiquant le chemin exact.
+
+# Sécurité complémentaire
+
+Le VPN ne remplace pas les autres protections : antivirus à jour, système patché, mots de passe forts et uniques, vigilance face au phishing. Les mises à jour de sécurité du client VPN sont obligatoires et ne doivent pas être différées.
+
+Toute demande de mot de passe par courriel est frauduleuse : le service IT ne la formulera jamais.
+
+# Contacts et mise à jour
+
+Support informatique via le portail de tickets (catégorie « Réseau / VPN »). Ce guide, version 1.6 du 1er janvier 2025, est maintenu par le Département Informatique.
+
+Les changements majeurs du client VPN sont annoncés au moins deux semaines à l'avance avec une session d'aide à la migration.

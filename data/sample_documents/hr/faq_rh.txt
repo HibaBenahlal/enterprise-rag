@@ -1,0 +1,41 @@
+FAQ Ressources Humaines
+Atlas Technologies — société fictive (projet de démonstration Enterprise RAG)
+Département propriétaire : Direction des Ressources Humaines (Ressources Humaines)
+Niveau de confidentialité : INTERNAL  |  Version : 1.8  |  Langue : fr  |  Effective depuis le 1er février 2025
+Document entièrement fictif, créé pour la démonstration du projet Enterprise RAG d'Atlas Technologies (société fictive située à Casablanca, Maroc).
+
+# Congés et absences
+
+« Comment poser mes congés ? » Déposez votre demande dans AtlasTime au moins quinze jours avant le départ ; votre manager répond sous cinq jours ouvrés. « Puis-je reporter des jours non pris ? » Oui, jusqu'à cinq jours reportables au 31 mars, avec accord préalable. « Je suis malade pendant mes congés ? » Transmettez votre certificat sous quarante-huit heures : les jours sont reportés.
+
+« Quels sont les congés exceptionnels ? » Mariage (4 jours), naissance (3 jours), décès d'un proche (2 à 5 jours selon le lien) : voir la politique des congés exceptionnels pour le tableau complet.
+
+# Paie et avantages
+
+« Quand est versée la paie ? » Le dernier jour ouvré du mois. « Où trouver mon bulletin ? » Dans l'espace salarié AtlasHR, rubrique « Mes documents ». « Comment mettre à jour mon RIB ou mon adresse ? » Via AtlasHR Self-Service ; la modification est validée par le service RH sous trois jours ouvrés.
+
+Les questions de paie urgentes (erreur manifeste) sont traitées en priorité : contactez votre gestionnaire RH avec le détail du bulletin concerné.
+
+# Télétravail et organisation
+
+« Puis-je télétravailler ? » Sous réserve d'au moins six mois d'ancienneté et d'une convention signée : deux jours par semaine maximum. « Quels jours de présence obligatoire ? » Ils sont fixés par votre manager et affichés dans l'outil d'équipe.
+
+« Je déménage : quelles démarches ? » Déclarez votre nouveau lieu de télétravail au service RH avant le changement ; une mise à jour de la convention peut être nécessaire.
+
+# Formation et évolution
+
+« Comment demander une formation ? » Déposez la demande (programme, devis) dans AtlasTime au moins un mois avant la session ; le service RH répond sous dix jours ouvrés. Chaque salarié bénéficie d'au moins trois jours de formation par an dans le cadre du plan.
+
+« Puis-je postuler à un poste interne ? » Oui, après un an d'ancienneté, avec l'accord du manager sur la date de prise de poste. Les offres internes sont publiées sur l'intranet.
+
+# Arrêt maladie et retour
+
+« Je suis en arrêt maladie : que faire ? » Informez votre manager dès que possible et transmettez le certificat médical au service RH dès le premier jour. À votre retour, un point d'étape avec votre manager est organisé en cas d'arrêt supérieur à deux semaines.
+
+Les visites de reprise et aménagements de poste sont coordonnés par le médecin du travail et le service RH.
+
+# Contacts et mise à jour
+
+Service RH : hr@atlas.ma (fictif, démonstration). Cette FAQ, version 1.8 du 1er février 2025, est relue chaque trimestre par la Direction des Ressources Humaines.
+
+Pour les cas particuliers non couverts, votre gestionnaire RH référent est votre interlocuteur unique : il répond sous trois jours ouvrés.

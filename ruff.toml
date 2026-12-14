@@ -1,0 +1,11 @@
+line-length = 120
+target-version = "py311"
+
+[lint]
+# E/F/I: pycodestyle errors, pyflakes, import sorting.
+# B008 (Depends/File/Form defaults) is intentionally not selected:
+# it is the idiomatic FastAPI dependency-injection style.
+# C408/UP031/ISC004 are style preferences disabled for this codebase
+# (data literals in scripts/corpus_data.py, legacy %-format in reports).
+select = ["E", "F", "I"]
+ignore = ["E501", "C408", "UP031", "ISC004", "E402"]  # E402: scripts set env vars before importing app

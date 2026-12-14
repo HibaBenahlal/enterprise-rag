@@ -1,0 +1,41 @@
+Glossaire de gestion de projet (FR/EN)
+Atlas Technologies — société fictive (projet de démonstration Enterprise RAG)
+Département propriétaire : Bureau PMO (Gestion de Projets (Project Management))
+Niveau de confidentialité : PUBLIC  |  Version : 1.2  |  Langue : fr  |  Effective depuis le 1er janvier 2025
+Document entièrement fictif, créé pour la démonstration du projet Enterprise RAG d'Atlas Technologies (société fictive située à Casablanca, Maroc).
+
+# Termes français (A–M)
+
+Cadrage : phase initiale définissant objectifs, périmètre et gouvernance. Charte projet : document fondateur signé par le sponsor. Comité de pilotage (COPIL) : instance de décision réunissant sponsor et parties prenantes. Dépendance : tâche ou décision externe conditionnant l'avancement. Estimation : quantification en jours-homme ou points d'effort. Jalon : événement de validation du planning. Livrable : résultat concret transmis au client ou à l'utilisateur.
+
+Matrice des risques : outil croisant probabilité et impact. MOA/MOE : maîtrise d'ouvrage (expression du besoin) et maîtrise d'œuvre (réalisation technique). Périmètre : ensemble inclus et exclu du projet. Planification : ordonnancement des tâches et des ressources. Qualité : conformité aux critères d'acceptation définis en amont.
+
+# Termes français (N–Z)
+
+Recette : validation formelle d'un livrable par son destinataire. Réserve pour aléas : marge budgétaire et calendaire couverte par les risques identifiés. Sponsor : décideur responsable des résultats du projet. Sprint : période courte et fixe de réalisation en Agile (deux semaines chez Atlas Technologies).
+
+Backlog (en français : registre des besoins) : liste priorisée des fonctionnalités. Velocity (vélocité) : capacité de livraison mesurée par sprint. Work in progress (en-cours) : nombre de tâches simultanées, à limiter pour fluidifier le flux.
+
+# English terms (A–M)
+
+Backlog: prioritised list of features and improvements. Burndown chart: remaining work over time in a sprint. Cadence: fixed rhythm of ceremonies and releases. Definition of done: shared quality criteria for an increment. Impediment: blocker preventing progress.
+
+Increment: usable, tested output of a sprint. Kanban: visual flow-based method limiting work in progress. KPI: key performance indicator of the project or product. Milestone: significant checkpoint in the roadmap, often contractual.
+
+# English terms (N–Z)
+
+Product Owner: role accountable for backlog value and acceptance. Retrospective: team ceremony to improve ways of working. Scrum Master: facilitator removing impediments and coaching the process. Sprint review: demonstration of the increment to stakeholders.
+
+Stakeholder: any person or group affected by the project. Velocity: amount of work completed per sprint, used for forecasting. Working agreement: team rules updated in retrospectives.
+
+# Sigles et abréviations
+
+AMOA : assistance à maîtrise d'ouvrage. COPIL : comité de pilotage. DSI : direction des systèmes d'information. KPI : indicateur clé de performance. PMO : Project Management Office (bureau de gestion de projets). PO : Product Owner. RH : ressources humaines. ROI : retour sur investissement.
+
+SLA : niveau de service engagé (Service Level Agreement). SSI : sécurité des systèmes d'information. UAT : user acceptance testing (recette utilisateur). VPN : réseau privé virtuel.
+
+# Mise à jour du glossaire
+
+Ce glossaire, version 1.2 du 1er janvier 2025, est maintenu par le Bureau PMO. Les termes nouveaux issus des projets sont proposés par les chefs de projet et intégrés après validation terminologique.
+
+En cas de divergence entre ce glossaire et les définitions contractuelles d'un projet, les définitions du contrat prévalent.

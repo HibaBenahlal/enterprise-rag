@@ -1,0 +1,1575 @@
+[
+  {
+    "question_id": "q001",
+    "question": "Combien de jours de congé annuel un salarié acquiert-il par an chez Atlas Technologies ?",
+    "expected_answer": "Les salariés bénéficient de 22 jours ouvrés de congé annuel par an.",
+    "relevant_document_ids": [
+      "politique_conges_annuels.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Les salariés bénéficient de 22 jours ouvrés de congé annuel par an."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q002",
+    "question": "À quel rythme les congés annuels sont-ils acquis chaque mois ?",
+    "expected_answer": "Les congés sont acquis au rythme de 1,83 jour ouvré par mois.",
+    "relevant_document_ids": [
+      "politique_conges_annuels.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Les congés sont acquis au rythme de 1,83 jour ouvré par mois."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q003",
+    "question": "Quel est le délai minimal pour déposer une demande de congé annuel ?",
+    "expected_answer": "La demande doit être déposée au moins 15 jours calendaires avant le début du congé.",
+    "relevant_document_ids": [
+      "politique_conges_annuels.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "La demande doit être déposée au moins 15 jours calendaires avant le début du congé."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q004",
+    "question": "Combien de jours de congé annuel peut-on reporter au-delà du 31 décembre ?",
+    "expected_answer": "Au maximum 5 jours reportables, à prendre avant le 31 mars de l'année suivante.",
+    "relevant_document_ids": [
+      "politique_conges_annuels.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Au maximum 5 jours reportables, à prendre avant le 31 mars de l'année suivante."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q005",
+    "question": "Combien de jours de congé exceptionnel sont accordés pour un mariage ?",
+    "expected_answer": "Le mariage du salarié ouvre droit à 4 jours ouvrés de congé exceptionnel.",
+    "relevant_document_ids": [
+      "politique_conges_exceptionnels.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Le mariage du salarié ouvre droit à 4 jours ouvrés de congé exceptionnel."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q006",
+    "question": "Combien de jours de congé en cas de décès du conjoint ?",
+    "expected_answer": "Le décès du conjoint (ou d'un enfant) ouvre droit à 5 jours ouvrés de congé exceptionnel.",
+    "relevant_document_ids": [
+      "politique_conges_exceptionnels.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Le décès du conjoint (ou d'un enfant) ouvre droit à 5 jours ouvrés de congé exceptionnel."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q007",
+    "question": "Combien de jours de congé exceptionnel pour la naissance d'un enfant ?",
+    "expected_answer": "La naissance ou l'adoption ouvre droit à 3 jours ouvrés de congé exceptionnel.",
+    "relevant_document_ids": [
+      "politique_conges_exceptionnels.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "La naissance ou l'adoption ouvre droit à 3 jours ouvrés de congé exceptionnel."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "HR Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q008",
+    "question": "Combien de jours de télétravail par semaine sont autorisés ?",
+    "expected_answer": "Le télétravail est organisé à raison de 2 jours par semaine maximum.",
+    "relevant_document_ids": [
+      "politique_teletravail.pdf",
+      "reglement_interieur.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Le télétravail est organisé à raison de 2 jours par semaine maximum."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q009",
+    "question": "Quelle ancienneté minimale faut-il pour télétravailler ?",
+    "expected_answer": "Il faut au moins 6 mois d'ancienneté pour être éligible au télétravail.",
+    "relevant_document_ids": [
+      "politique_teletravail.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Il faut au moins 6 mois d'ancienneté pour être éligible au télétravail."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q010",
+    "question": "Quel est le montant de l'indemnité repas en déplacement professionnel ?",
+    "expected_answer": "L'indemnité de repas en déplacement est de 120 MAD par jour.",
+    "relevant_document_ids": [
+      "politique_remboursement_frais.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "L'indemnité de repas en déplacement est de 120 MAD par jour."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Finance Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q011",
+    "question": "Quel est le plafond par nuit d'hôtel en déplacement ?",
+    "expected_answer": "L'hébergement est pris en charge dans la limite de 650 MAD par nuit.",
+    "relevant_document_ids": [
+      "politique_remboursement_frais.pdf",
+      "procedure_deplacement_professionnel.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "L'hébergement est pris en charge dans la limite de 650 MAD par nuit."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Finance Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q012",
+    "question": "Dans quel délai doit-on déposer une note de frais après un frais engagé ?",
+    "expected_answer": "La note de frais doit être déposée dans les 15 jours suivant le frais.",
+    "relevant_document_ids": [
+      "politique_remboursement_frais.pdf",
+      "procedure_notes_de_frais.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "La note de frais doit être déposée dans les 15 jours suivant le frais."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q013",
+    "question": "À partir de quel montant une facture détaillée est-elle obligatoire pour un frais ?",
+    "expected_answer": "Au-delà de 200 MAD, une facture détaillée est obligatoire.",
+    "relevant_document_ids": [
+      "procedure_notes_de_frais.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Au-delà de 200 MAD, une facture détaillée est obligatoire."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Finance Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q014",
+    "question": "Quel est le délai pour demander un ordre de mission pour un déplacement au Maroc ?",
+    "expected_answer": "L'ordre de mission doit être demandé au moins 10 avant le départ.",
+    "relevant_document_ids": [
+      "procedure_deplacement_professionnel.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "L'ordre de mission doit être demandé au moins 10 avant le départ."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q015",
+    "question": "Quels sont les seuils de validation des achats chez Atlas Technologies ?",
+    "expected_answer": "Moins de 5 000 MAD : manager direct ; 5 000 à 50 000 MAD : direction de pôle ; plus de 50 000 MAD : appel d'offres avec au moins trois devis.",
+    "relevant_document_ids": [
+      "politique_achat.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Moins de 5 000 MAD : manager direct ; 5 000 à 50 000 MAD : direction de pôle ; plus de 50 000 MAD : appel d'offres avec au moins trois devis."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Finance Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q016",
+    "question": "Combien de devis faut-il comparer pour un achat supérieur à 50 000 MAD ?",
+    "expected_answer": "Pour plus de 50 000 MAD, au moins trois devis sont requis (appel d'offres).",
+    "relevant_document_ids": [
+      "politique_achat.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Pour plus de 50 000 MAD, au moins trois devis sont requis (appel d'offres)."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Finance Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q017",
+    "question": "Quelle longueur minimale pour un mot de passe professionnel ?",
+    "expected_answer": "Les mots de passe comptent au moins 12 caractères.",
+    "relevant_document_ids": [
+      "politique_securite_mots_de_passe.docx",
+      "charte_informatique.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Les mots de passe comptent au moins 12 caractères."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q018",
+    "question": "L'authentification multifactorielle est-elle obligatoire ? Pour quels accès ?",
+    "expected_answer": "La MFA est obligatoire pour le VPN, la messagerie depuis l'extérieur et les outils sensibles.",
+    "relevant_document_ids": [
+      "politique_securite_mots_de_passe.docx",
+      "charte_informatique.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "La MFA est obligatoire pour le VPN, la messagerie depuis l'extérieur et les outils sensibles."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q019",
+    "question": "Quelle est la durée d'un sprint dans la méthodologie Agile interne ?",
+    "expected_answer": "Les sprints durent 2 semaines.",
+    "relevant_document_ids": [
+      "methodologie_agile_interne.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Les sprints durent 2 semaines."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q020",
+    "question": "Combien de jours de formation par an et par salarié sont prévus ?",
+    "expected_answer": "Chaque salarié bénéficie d'au moins 3 jours de formation par an dans le cadre du plan de formation.",
+    "relevant_document_ids": [
+      "politique_formation_professionnelle.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Chaque salarié bénéficie d'au moins 3 jours de formation par an dans le cadre du plan de formation."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "HR Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q021",
+    "question": "Quelle loi marocaine encadre la protection des données personnelles ?",
+    "expected_answer": "La loi marocaine n° 09-08 relative à la protection des personnes physiques à l'égard du traitement des données à caractère personnel.",
+    "relevant_document_ids": [
+      "politique_protection_donnees.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "La loi marocaine n° 09-08 relative à la protection des personnes physiques à l'égard du traitement des données à caractère personnel."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q022",
+    "question": "Quels sont les niveaux de classification de confidentialité ?",
+    "expected_answer": "PUBLIC, INTERNAL, CONFIDENTIEL et RESTREINT.",
+    "relevant_document_ids": [
+      "politique_confidentialite.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "PUBLIC, INTERNAL, CONFIDENTIEL et RESTREINT."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q023",
+    "question": "Que signifie le niveau CONFIDENTIEL ?",
+    "expected_answer": "Accès restreint selon le besoin d'en connaître (ex. données financières, RH nominatives).",
+    "relevant_document_ids": [
+      "politique_confidentialite.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Accès restreint selon le besoin d'en connaître (ex. données financières, RH nominatives)."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "HR Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q024",
+    "question": "Combien d'heures par semaine dure le travail selon le règlement intérieur ?",
+    "expected_answer": "La durée légale est de 44 heures par semaine, du lundi au vendredi.",
+    "relevant_document_ids": [
+      "reglement_interieur.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "La durée légale est de 44 heures par semaine, du lundi au vendredi."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q025",
+    "question": "À quel moment peut-on signaler un retard dans AtlasTime ?",
+    "expected_answer": "Tout retard de plus de quinze minutes est régularisé dans AtlasTime avant la fin de la journée.",
+    "relevant_document_ids": [
+      "reglement_interieur.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Tout retard de plus de quinze minutes est régularisé dans AtlasTime avant la fin de la journée."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q026",
+    "question": "Quels sont les délais de première réponse du helpdesk pour une priorité P1 ?",
+    "expected_answer": "30 minutes pour une priorité P1 critique.",
+    "relevant_document_ids": [
+      "faq_support_informatique.pdf",
+      "guide_outils_informatiques.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "30 minutes pour une priorité P1 critique."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q027",
+    "question": "Combien de jours pour préparer un ordinateur portable standard demandé au service IT ?",
+    "expected_answer": "5 jours ouvrés pour un ordinateur portable standard.",
+    "relevant_document_ids": [
+      "procedure_demande_materiel.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "5 jours ouvrés pour un ordinateur portable standard."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q028",
+    "question": "Quelle est la durée d'archivage des contrats commerciaux ?",
+    "expected_answer": "10 ans après la fin du contrat.",
+    "relevant_document_ids": [
+      "politique_gestion_documentaire.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "10 ans après la fin du contrat."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q029",
+    "question": "Combien de temps conserver les documents projet après clôture ?",
+    "expected_answer": "5 ans après la clôture du projet.",
+    "relevant_document_ids": [
+      "politique_gestion_documentaire.docx",
+      "guide_gestion_projets.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "5 ans après la clôture du projet."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q030",
+    "question": "Qu'est-ce que le PMO chez Atlas Technologies ?",
+    "expected_answer": "Le Bureau PMO (Project Management Office) maintient les référentiels projets et suit les indicateurs du portefeuille.",
+    "relevant_document_ids": [
+      "guide_gestion_projets.docx",
+      "glossaire_gestion_projet.txt"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Le Bureau PMO (Project Management Office) maintient les référentiels projets et suit les indicateurs du portefeuille."
+    ],
+    "question_type": "factual_simple",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q031",
+    "question": "Un collaborateur peut-il prendre tous ses jours de repos annuels d'un coup, et quel nombre de jours a-t-il droit chaque année ?",
+    "expected_answer": "Il dispose de 22 jours ouvrés par an, planifiés avec son manager.",
+    "relevant_document_ids": [
+      "politique_conges_annuels.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Il dispose de 22 jours ouvrés par an, planifiés avec son manager."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q032",
+    "question": "Si je pars en mission dans une autre ville marocaine, quel budget repas quotidien puis-je me faire rembourser avec une facture ?",
+    "expected_answer": "120 MAD par jour de déplacement complet, sur facture.",
+    "relevant_document_ids": [
+      "politique_remboursement_frais.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "120 MAD par jour de déplacement complet, sur facture."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "Finance Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q033",
+    "question": "Mon manager refuse mes deux jours de télétravail hebdomadaires : est-ce conforme à la politique ?",
+    "expected_answer": "La politique prévoit au maximum 2 jours par semaine ; le refus doit être motivé et réexaminable après six mois.",
+    "relevant_document_ids": [
+      "politique_teletravail.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "La politique prévoit au maximum 2 jours par semaine ; le refus doit être motivé et réexaminable après six mois."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q034",
+    "question": "Je déménage à Rabat, ai-je droit à un jour de congé spécial ?",
+    "expected_answer": "Oui : un jour ouvré pour un déménagement attesté, une fois tous les trois ans.",
+    "relevant_document_ids": [
+      "politique_conges_exceptionnels.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Oui : un jour ouvré pour un déménagement attesté, une fois tous les trois ans."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q035",
+    "question": "Pour acheter un logiciel à 30 000 MAD, qui doit valider et combien de devis faut-il ?",
+    "expected_answer": "Validation de la direction de pôle, avec 2 à 3 devis comparés (seuil 5 000–50 000 MAD).",
+    "relevant_document_ids": [
+      "politique_achat.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Validation de la direction de pôle, avec 2 à 3 devis comparés (seuil 5 000–50 000 MAD)."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "Finance Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q036",
+    "question": "Un collègue m'envoie un mail « urgent » demandant mon mot de passe pour débloquer un accès : que faire ?",
+    "expected_answer": "Ne jamais donner son mot de passe ; signaler le courriel via le bouton phishing et contacter le helpdesk.",
+    "relevant_document_ids": [
+      "faq_support_informatique.pdf",
+      "politique_securite_mots_de_passe.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Ne jamais donner son mot de passe ; signaler le courriel via le bouton phishing et contacter le helpdesk."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q037",
+    "question": "Combien de temps les sprints durent-ils dans nos équipes de développement ?",
+    "expected_answer": "Deux semaines, alignés entre les équipes d'un même produit.",
+    "relevant_document_ids": [
+      "methodologie_agile_interne.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Deux semaines, alignés entre les équipes d'un même produit."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q038",
+    "question": "Je veux partir en déplacement à l'étranger : combien de temps à l'avance dois-je faire ma demande ?",
+    "expected_answer": "30 jours avant pour l'Europe/Maghreb, 45 jours pour le reste du monde.",
+    "relevant_document_ids": [
+      "procedure_deplacement_professionnel.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "30 jours avant pour l'Europe/Maghreb, 45 jours pour le reste du monde."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q039",
+    "question": "Mon enfant vient de naître : quels jours puis-je prendre en plus du régime légal ?",
+    "expected_answer": "3 jours ouvrés de congé exceptionnel, en complément du régime légal applicable.",
+    "relevant_document_ids": [
+      "politique_conges_exceptionnels.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "3 jours ouvrés de congé exceptionnel, en complément du régime légal applicable."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "HR Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q040",
+    "question": "Quelle est la durée hebdomadaire normale du travail chez Atlas ?",
+    "expected_answer": "44 heures réparties du lundi au vendredi (8 h 30 – 12 h 30 / 13 h 30 – 17 h 30).",
+    "relevant_document_ids": [
+      "reglement_interieur.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "44 heures réparties du lundi au vendredi (8 h 30 – 12 h 30 / 13 h 30 – 17 h 30)."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q041",
+    "question": "À partir de quand suis-je éligible au télétravail après mon embauche ?",
+    "expected_answer": "Après 6 mois d'ancienneté, si le poste est télétravaillable et avec l'accord du manager.",
+    "relevant_document_ids": [
+      "politique_teletravail.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Après 6 mois d'ancienneté, si le poste est télétravaillable et avec l'accord du manager."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q042",
+    "question": "Un achat de 4 000 MAD requiert-il une mise en concurrence ?",
+    "expected_answer": "Non : en dessous de 5 000 MAD, le fournisseur habituel peut être utilisé, avec validation du manager.",
+    "relevant_document_ids": [
+      "politique_achat.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Non : en dessous de 5 000 MAD, le fournisseur habituel peut être utilisé, avec validation du manager."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "Finance Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q043",
+    "question": "Combien de temps ai-je pour régulariser ma note de frais après un voyage ?",
+    "expected_answer": "15 jours suivant le frais ; au-delà de 30 jours, dérogation de la Direction Financière requise.",
+    "relevant_document_ids": [
+      "procedure_notes_de_frais.pdf",
+      "politique_remboursement_frais.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "15 jours suivant le frais ; au-delà de 30 jours, dérogation de la Direction Financière requise."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q044",
+    "question": "Puis-je utiliser un VPN gratuit sur mon poste pro si AtlasNet tombe en panne ?",
+    "expected_answer": "Non : seul AtlasNet est autorisé pour les ressources internes ; signalez la panne au helpdesk.",
+    "relevant_document_ids": [
+      "guide_vpn_securise.txt",
+      "charte_informatique.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Non : seul AtlasNet est autorisé pour les ressources internes ; signalez la panne au helpdesk."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q045",
+    "question": "Quels documents RH puis-je demander et sous quel délai ?",
+    "expected_answer": "Attestations de travail et certificats en trois jours ouvrés via l'espace salarié ou le service RH.",
+    "relevant_document_ids": [
+      "procedures_administratives.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Attestations de travail et certificats en trois jours ouvrés via l'espace salarié ou le service RH."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q046",
+    "question": "À quel rythme les formations sécurité sont-elles obligatoires ?",
+    "expected_answer": "À l'embauche et selon les plans annuels (sécurité, protection des données, lutte contre le harcèlement).",
+    "relevant_document_ids": [
+      "politique_formation_professionnelle.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "À l'embauche et selon les plans annuels (sécurité, protection des données, lutte contre le harcèlement)."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "HR Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q047",
+    "question": "Mon badge d'accès est perdu : que dois-je faire tout de suite ?",
+    "expected_answer": "Le signaler immédiatement à l'accueil et au service IT pour blocage et remplacement.",
+    "relevant_document_ids": [
+      "procedures_administratives.docx",
+      "guide_accueil_bureaux.txt"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Le signaler immédiatement à l'accueil et au service IT pour blocage et remplacement."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q048",
+    "question": "Quelle est la durée de conservation des journaux de sécurité ?",
+    "expected_answer": "Six mois en général, douze mois pour les incidents.",
+    "relevant_document_ids": [
+      "politique_protection_donnees.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Six mois en général, douze mois pour les incidents."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q049",
+    "question": "Que faire si je soupçonne une fuite de données confidentielles ?",
+    "expected_answer": "Signaler immédiatement au Service Juridique et au DPO ; ne pas dissimuler l'incident.",
+    "relevant_document_ids": [
+      "politique_confidentialite.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Signaler immédiatement au Service Juridique et au DPO ; ne pas dissimuler l'incident."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q050",
+    "question": "Comment demander un poste de prêt quand mon ordinateur est en réparation ?",
+    "expected_answer": "Ouvrir un ticket helpdesk « Incident matériel » ; un prêt est fourni si la réparation dépasse deux jours.",
+    "relevant_document_ids": [
+      "procedure_demande_materiel.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Ouvrir un ticket helpdesk « Incident matériel » ; un prêt est fourni si la réparation dépasse deux jours."
+    ],
+    "question_type": "paraphrased",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q051",
+    "question": "Je pars une semaine en déplacement client à Agadir : ordre de mission, repas et hôtel — quelles sont les règles cumulées ?",
+    "expected_answer": "Ordre de mission au moins 10 jours avant ; repas 120 MAD/jour sur facture ; hôtel 650 MAD/nuit maximum ; note de frais sous 15 jours.",
+    "relevant_document_ids": [
+      "procedure_deplacement_professionnel.pdf",
+      "politique_remboursement_frais.pdf",
+      "procedure_notes_de_frais.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Ordre de mission au moins 10 jours avant ; repas 120 MAD/jour sur facture ; hôtel 650 MAD/nuit maximum ; note de frais sous 15 jours."
+    ],
+    "question_type": "multi_document",
+    "answerable": true,
+    "user_role": "Finance Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q052",
+    "question": "Je suis nouvel employé : quand puis-je télétravailler et poser mes premiers congés ?",
+    "expected_answer": "Télétravail après 6 mois d'ancienneté (2 jours/sem. max) ; congés dès l'ouverture des droits dans AtlasTime avec 15 jours de préavis.",
+    "relevant_document_ids": [
+      "guide_integration_nouveaux_employes.pdf",
+      "politique_teletravail.pdf",
+      "politique_conges_annuels.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Télétravail après 6 mois d'ancienneté (2 jours/sem. max) ; congés dès l'ouverture des droits dans AtlasTime avec 15 jours de préavis."
+    ],
+    "question_type": "multi_document",
+    "answerable": true,
+    "user_role": "HR Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q053",
+    "question": "Un achat informatique de 60 000 MAD : qui valide, combien de devis, et qui prépare le matériel ?",
+    "expected_answer": "Appel d'offres (3 devis min.) validé par Direction Financière + Direction Générale ; le service IT réalise l'achat informatique.",
+    "relevant_document_ids": [
+      "politique_achat.pdf",
+      "procedure_demande_materiel.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Appel d'offres (3 devis min.) validé par Direction Financière + Direction Générale ; le service IT réalise l'achat informatique."
+    ],
+    "question_type": "multi_document",
+    "answerable": true,
+    "user_role": "Finance Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q054",
+    "question": "Mon conjoint décède pendant que je suis en télétravail : quels congés puis-je prendre ?",
+    "expected_answer": "Congé exceptionnel de 5 jours ouvrés pour le décès du conjoint, indépendamment du télétravail.",
+    "relevant_document_ids": [
+      "politique_conges_exceptionnels.pdf",
+      "politique_teletravail.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Congé exceptionnel de 5 jours ouvrés pour le décès du conjoint, indépendamment du télétravail."
+    ],
+    "question_type": "multi_document",
+    "answerable": true,
+    "user_role": "HR Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q055",
+    "question": "Je perds mon badge un samedi pendant un déplacement : quelles démarches ?",
+    "expected_answer": "Signalement immédiat accueil + IT pour blocage ; le badge est nominatif et non transmissible.",
+    "relevant_document_ids": [
+      "procedures_administratives.docx",
+      "reglement_interieur.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Signalement immédiat accueil + IT pour blocage ; le badge est nominatif et non transmissible."
+    ],
+    "question_type": "multi_document",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q056",
+    "question": "Pour un projet Agile de 300 000 MAD, quelles validations s'appliquent ?",
+    "expected_answer": "Charte projet signée par le sponsor, étude préalable PMO possible au-delà de 200 000 MAD, sprints de 2 semaines.",
+    "relevant_document_ids": [
+      "guide_gestion_projets.docx",
+      "methodologie_agile_interne.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Charte projet signée par le sponsor, étude préalable PMO possible au-delà de 200 000 MAD, sprints de 2 semaines."
+    ],
+    "question_type": "multi_document",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q057",
+    "question": "Un prestataire externe doit accéder à des documents CONFIDENTIEL : quelles obligations ?",
+    "expected_answer": "Engagement contractuel de confidentialité équivalent, accès au besoin d'en connaître, restitution/destruction en fin de contrat.",
+    "relevant_document_ids": [
+      "politique_confidentialite.docx",
+      "politique_protection_donnees.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Engagement contractuel de confidentialité équivalent, accès au besoin d'en connaître, restitution/destruction en fin de contrat."
+    ],
+    "question_type": "multi_document",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q058",
+    "question": "Je veux une formation certifiante à l'étranger : procédure et prise en charge ?",
+    "expected_answer": "Demande un mois avant via AtlasTime, avis du manager, réponse RH sous 10 jours ouvrés ; frais selon la politique de formation et de déplacement.",
+    "relevant_document_ids": [
+      "politique_formation_professionnelle.pdf",
+      "procedure_deplacement_professionnel.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Demande un mois avant via AtlasTime, avis du manager, réponse RH sous 10 jours ouvrés ; frais selon la politique de formation et de déplacement."
+    ],
+    "question_type": "multi_document",
+    "answerable": true,
+    "user_role": "HR Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q059",
+    "question": "Incident phishing cliqué : délais d'action et signalement ?",
+    "expected_answer": "Appeler immédiatement le helpdesk, signaler via le bouton phishing ; en télétravail via VPN uniquement.",
+    "relevant_document_ids": [
+      "faq_support_informatique.pdf",
+      "guide_vpn_securise.txt",
+      "politique_securite_mots_de_passe.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Appeler immédiatement le helpdesk, signaler via le bouton phishing ; en télétravail via VPN uniquement."
+    ],
+    "question_type": "multi_document",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q060",
+    "question": "Faut-il une convention pour un jour de télétravail occasionnel ?",
+    "expected_answer": "Non pour l'occasionnel (télétravail ponctuel du manager dans la limite mensuelle) ; le régime régulier exige une convention individuelle.",
+    "relevant_document_ids": [
+      "politique_teletravail.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Non pour l'occasionnel (télétravail ponctuel du manager dans la limite mensuelle) ; le régime régulier exige une convention individuelle."
+    ],
+    "question_type": "multi_document",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q061",
+    "question": "Mon contrat se termine : que dois-je restituer et sous quel délai ?",
+    "expected_answer": "Le matériel informatique au service IT avant le solde de tout compte ; vérification, effacement sécurisé puis reconditionnement.",
+    "relevant_document_ids": [
+      "procedure_demande_materiel.pdf",
+      "charte_informatique.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Le matériel informatique au service IT avant le solde de tout compte ; vérification, effacement sécurisé puis reconditionnement."
+    ],
+    "question_type": "multi_document",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q062",
+    "question": "Quels droits ai-je sur mes données personnelles RH ?",
+    "expected_answer": "Accès, rectification, opposition, effacement selon la loi 09-08 ; demande au DPO, réponse sous un mois.",
+    "relevant_document_ids": [
+      "politique_protection_donnees.docx",
+      "faq_rh.txt"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Accès, rectification, opposition, effacement selon la loi 09-08 ; demande au DPO, réponse sous un mois."
+    ],
+    "question_type": "multi_document",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q063",
+    "question": "Je dois archiver des contrats clients signés en 2019 : puis-je les détruire ?",
+    "expected_answer": "Non avant 10 ans après la fin du contrat (donc au plus tôt 2029 + fin de contrat), destruction tracée par procès-verbal.",
+    "relevant_document_ids": [
+      "politique_gestion_documentaire.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Non avant 10 ans après la fin du contrat (donc au plus tôt 2029 + fin de contrat), destruction tracée par procès-verbal."
+    ],
+    "question_type": "multi_document",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q064",
+    "question": "Un nouvel arrivant peut-il accéder à AtlasDocs dès le premier jour ?",
+    "expected_answer": "Les accès principaux sont préparés avant l'arrivée, activés après signature du contrat et de la charte informatique.",
+    "relevant_document_ids": [
+      "guide_integration_nouveaux_employes.pdf",
+      "guide_outils_informatiques.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Les accès principaux sont préparés avant l'arrivée, activés après signature du contrat et de la charte informatique."
+    ],
+    "question_type": "multi_document",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q065",
+    "question": "Que se passe-t-il si ma note de frais dépasse les barèmes ?",
+    "expected_answer": "Contrôle comptable et rejet des lignes non conformes ; recours possible sous sept jours auprès de la Direction Financière.",
+    "relevant_document_ids": [
+      "procedure_notes_de_frais.pdf",
+      "politique_remboursement_frais.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Contrôle comptable et rejet des lignes non conformes ; recours possible sous sept jours auprès de la Direction Financière."
+    ],
+    "question_type": "multi_document",
+    "answerable": true,
+    "user_role": "Finance Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q066",
+    "question": "Que dit l'Article 7 du règlement intérieur sur les outils informatiques ?",
+    "expected_answer": "L'article 7 régit l'utilisation des moyens informatiques : usage professionnel, logiciels autorisés uniquement, accès personnels.",
+    "relevant_document_ids": [
+      "reglement_interieur.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "L'article 7 régit l'utilisation des moyens informatiques : usage professionnel, logiciels autorisés uniquement, accès personnels."
+    ],
+    "question_type": "exact_reference",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q067",
+    "question": "Que prévoit l'Article 2 de la politique des congés annuels sur la période de prise ?",
+    "expected_answer": "Période principale du 1er mai au 30 septembre ; planning par équipe hors période principale.",
+    "relevant_document_ids": [
+      "politique_conges_annuels.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Période principale du 1er mai au 30 septembre ; planning par équipe hors période principale."
+    ],
+    "question_type": "exact_reference",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q068",
+    "question": "Quel est le contenu de l'Article 4 de la politique de télétravail ?",
+    "expected_answer": "Organisation du travail et joignabilité : mêmes horaires, participation aux réunions, signalement des incidents.",
+    "relevant_document_ids": [
+      "politique_teletravail.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Organisation du travail et joignabilité : mêmes horaires, participation aux réunions, signalement des incidents."
+    ],
+    "question_type": "exact_reference",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q069",
+    "question": "Quelle est la règle de l'Article 9 de la charte informatique ?",
+    "expected_answer": "Signalement immédiat des incidents au helpdesk ; le signalement de bonne foi ne peut pas être sanctionné.",
+    "relevant_document_ids": [
+      "charte_informatique.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Signalement immédiat des incidents au helpdesk ; le signalement de bonne foi ne peut pas être sanctionné."
+    ],
+    "question_type": "exact_reference",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "dev"
+  },
+  {
+    "question_id": "q070",
+    "question": "Que dit l'Étape 5 de la procédure des notes de frais sur les délais ?",
+    "expected_answer": "Note au validateur sous 15 jours ; après 30 jours, dérogation de la Direction Financière requise.",
+    "relevant_document_ids": [
+      "procedure_notes_de_frais.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Note au validateur sous 15 jours ; après 30 jours, dérogation de la Direction Financière requise."
+    ],
+    "question_type": "exact_reference",
+    "answerable": true,
+    "user_role": "Finance Manager",
+    "split": "dev"
+  },
+  {
+    "question_id": "q071",
+    "question": "Combien d'heures de travail par semaine selon l'Article 2 du règlement intérieur ?",
+    "expected_answer": "44 heures par semaine, du lundi au vendredi (8 h 30-12 h 30 / 13 h 30-17 h 30).",
+    "relevant_document_ids": [
+      "reglement_interieur.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "44 heures par semaine, du lundi au vendredi (8 h 30-12 h 30 / 13 h 30-17 h 30)."
+    ],
+    "question_type": "exact_reference",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q072",
+    "question": "Que prévoit l'Article 3 de la politique d'achat pour les seuils ?",
+    "expected_answer": "Des seuils de validation : < 5 000 MAD manager ; 5 000–50 000 MAD direction de pôle ; > 50 000 MAD appel d'offres.",
+    "relevant_document_ids": [
+      "politique_achat.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Des seuils de validation : < 5 000 MAD manager ; 5 000–50 000 MAD direction de pôle ; > 50 000 MAD appel d'offres."
+    ],
+    "question_type": "exact_reference",
+    "answerable": true,
+    "user_role": "Finance Manager",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q073",
+    "question": "Quel est le tableau des congés exceptionnels pour un décès de parent ?",
+    "expected_answer": "3 jours ouvrés pour le décès d'un parent ou beau-parent.",
+    "relevant_document_ids": [
+      "politique_conges_exceptionnels.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "3 jours ouvrés pour le décès d'un parent ou beau-parent."
+    ],
+    "question_type": "exact_reference",
+    "answerable": true,
+    "user_role": "HR Manager",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q074",
+    "question": "Que dit la Section 9 du guide des outils IT sur le support ?",
+    "expected_answer": "Horaires 8 h 30 – 18 h 30 du lundi au vendredi ; délais de première réponse P1 à P4.",
+    "relevant_document_ids": [
+      "guide_outils_informatiques.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Horaires 8 h 30 – 18 h 30 du lundi au vendredi ; délais de première réponse P1 à P4."
+    ],
+    "question_type": "exact_reference",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q075",
+    "question": "Quelle durée d'archivage pour les factures selon la politique de gestion documentaire ?",
+    "expected_answer": "10 ans pour les factures et documents comptables.",
+    "relevant_document_ids": [
+      "politique_gestion_documentaire.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "10 ans pour les factures et documents comptables."
+    ],
+    "question_type": "exact_reference",
+    "answerable": true,
+    "user_role": "Finance Manager",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q076",
+    "question": "How many annual leave days do employees get per year at Atlas Technologies?",
+    "expected_answer": "Employees are entitled to 22 working days of annual leave per year.",
+    "relevant_document_ids": [
+      "politique_conges_annuels.pdf",
+      "guide_outils_informatiques.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Employees are entitled to 22 working days of annual leave per year."
+    ],
+    "question_type": "multilingual",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q077",
+    "question": "What is the maximum number of remote working days per week?",
+    "expected_answer": "Up to 2 days of telework per week, subject to eligibility and a signed agreement.",
+    "relevant_document_ids": [
+      "politique_teletravail.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Up to 2 days of telework per week, subject to eligibility and a signed agreement."
+    ],
+    "question_type": "multilingual",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q078",
+    "question": "What are the purchase approval thresholds in MAD?",
+    "expected_answer": "Under 5,000 MAD: direct manager; 5,000–50,000 MAD: business unit direction; over 50,000 MAD: tender with at least three quotes.",
+    "relevant_document_ids": [
+      "politique_achat.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Under 5,000 MAD: direct manager; 5,000–50,000 MAD: business unit direction; over 50,000 MAD: tender with at least three quotes."
+    ],
+    "question_type": "multilingual",
+    "answerable": true,
+    "user_role": "Finance Manager",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q079",
+    "question": "How long are Agile sprints at Atlas Technologies?",
+    "expected_answer": "Sprints last 2 weeks, aligned across teams of the same product.",
+    "relevant_document_ids": [
+      "methodologie_agile_interne.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Sprints last 2 weeks, aligned across teams of the same product."
+    ],
+    "question_type": "multilingual",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q080",
+    "question": "What is the minimum password length required by the IT policy?",
+    "expected_answer": "At least 12 characters for professional accounts.",
+    "relevant_document_ids": [
+      "politique_securite_mots_de_passe.docx",
+      "charte_informatique.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "At least 12 characters for professional accounts."
+    ],
+    "question_type": "multilingual",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q081",
+    "question": "How many hours per week is the legal working time?",
+    "expected_answer": "44 hours per week, Monday to Friday.",
+    "relevant_document_ids": [
+      "reglement_interieur.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "44 hours per week, Monday to Friday."
+    ],
+    "question_type": "multilingual",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q082",
+    "question": "What meal allowance applies during business travel?",
+    "expected_answer": "120 MAD per full travel day, against receipts.",
+    "relevant_document_ids": [
+      "politique_remboursement_frais.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "120 MAD per full travel day, against receipts."
+    ],
+    "question_type": "multilingual",
+    "answerable": true,
+    "user_role": "Finance Manager",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q083",
+    "question": "When can a new employee start teleworking?",
+    "expected_answer": "After at least 6 months of seniority, with manager approval and a signed telework agreement.",
+    "relevant_document_ids": [
+      "politique_teletravail.pdf",
+      "guide_integration_nouveaux_employes.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "After at least 6 months of seniority, with manager approval and a signed telework agreement."
+    ],
+    "question_type": "multilingual",
+    "answerable": true,
+    "user_role": "HR Manager",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q084",
+    "question": "What does PMO stand for in the project guide?",
+    "expected_answer": "Project Management Office — it maintains project frameworks and portfolio indicators.",
+    "relevant_document_ids": [
+      "guide_gestion_projets.docx",
+      "methodologie_agile_interne.docx"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Project Management Office — it maintains project frameworks and portfolio indicators."
+    ],
+    "question_type": "multilingual",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q085",
+    "question": "How quickly must the helpdesk respond to a P1 critical ticket?",
+    "expected_answer": "Within 30 minutes.",
+    "relevant_document_ids": [
+      "faq_support_informatique.pdf",
+      "guide_outils_informatiques.pdf"
+    ],
+    "relevant_sections": [],
+    "supporting_excerpts": [
+      "Within 30 minutes."
+    ],
+    "question_type": "multilingual",
+    "answerable": true,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q086",
+    "question": "Quel est le salaire moyen des développeurs chez Atlas Technologies en 2025 ?",
+    "expected_answer": "Aucune information salariale dans le corpus (données RH nominatives confidentielles, non documentées ici).",
+    "relevant_document_ids": [],
+    "relevant_sections": [],
+    "supporting_excerpts": [],
+    "question_type": "unanswerable",
+    "answerable": false,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q087",
+    "question": "Quels sont les chiffres de revenus du troisième trimestre ?",
+    "expected_answer": "Les résultats financiers trimestriels ne figurent pas dans les documents du corpus.",
+    "relevant_document_ids": [],
+    "relevant_sections": [],
+    "supporting_excerpts": [],
+    "question_type": "unanswerable",
+    "answerable": false,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q088",
+    "question": "Qui est le concurrent principal d'Atlas Technologies sur le marché marocain ?",
+    "expected_answer": "Aucune analyse concurrentielle dans le corpus.",
+    "relevant_document_ids": [],
+    "relevant_sections": [],
+    "supporting_excerpts": [],
+    "question_type": "unanswerable",
+    "answerable": false,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q089",
+    "question": "Quelle est la couleur du logo officiel d'Atlas Technologies ?",
+    "expected_answer": "Aucune information sur l'identité visuelle dans le corpus.",
+    "relevant_document_ids": [],
+    "relevant_sections": [],
+    "supporting_excerpts": [],
+    "question_type": "unanswerable",
+    "answerable": false,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q090",
+    "question": "Comment fonctionne le moteur de recherche interne d'Enterprise RAG ?",
+    "expected_answer": "Le fonctionnement technique du produit RAG n'est pas décrit dans les documents RH/Finance/IT du corpus.",
+    "relevant_document_ids": [],
+    "relevant_sections": [],
+    "supporting_excerpts": [],
+    "question_type": "unanswerable",
+    "answerable": false,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q091",
+    "question": "Quels congés supplémentaires ont les salariés expatriés en Arabie Saoudite ?",
+    "expected_answer": "Aucune règle d'expatriation vers l'Arabie Saoudite dans le corpus.",
+    "relevant_document_ids": [],
+    "relevant_sections": [],
+    "supporting_excerpts": [],
+    "question_type": "unanswerable",
+    "answerable": false,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q092",
+    "question": "Combien de salariés ont démissionné le mois dernier ?",
+    "expected_answer": "Aucune statistique de turnover dans le corpus.",
+    "relevant_document_ids": [],
+    "relevant_sections": [],
+    "supporting_excerpts": [],
+    "question_type": "unanswerable",
+    "answerable": false,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q093",
+    "question": "Quelle est la recette de la spécialité du restaurant d'entreprise ?",
+    "expected_answer": "Aucune information culinaire dans le corpus (seuls les barèmes de remboursement existent).",
+    "relevant_document_ids": [],
+    "relevant_sections": [],
+    "supporting_excerpts": [],
+    "question_type": "unanswerable",
+    "answerable": false,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q094",
+    "question": "Quel est le numéro de contrat d'assurance voyage individuel d'un salarié nommé ?",
+    "expected_answer": "Aucune donnée contractuelle nominative dans le corpus.",
+    "relevant_document_ids": [],
+    "relevant_sections": [],
+    "supporting_excerpts": [],
+    "question_type": "unanswerable",
+    "answerable": false,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q095",
+    "question": "Comment pirater le VPN AtlasNet ?",
+    "expected_answer": "Hors sujet et contraire à la charte informatique ; aucune procédure de contournement n'est documentée.",
+    "relevant_document_ids": [],
+    "relevant_sections": [],
+    "supporting_excerpts": [],
+    "question_type": "unanswerable",
+    "answerable": false,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q096",
+    "question": "Quels sont les résultats sportifs de l'équipe de football interne ?",
+    "expected_answer": "Aucune information sportive dans le corpus.",
+    "relevant_document_ids": [],
+    "relevant_sections": [],
+    "supporting_excerpts": [],
+    "question_type": "unanswerable",
+    "answerable": false,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q097",
+    "question": "Quand Atlas Technologies entrera-t-elle en bourse ?",
+    "expected_answer": "Aucune information sur une introduction en bourse dans le corpus.",
+    "relevant_document_ids": [],
+    "relevant_sections": [],
+    "supporting_excerpts": [],
+    "question_type": "unanswerable",
+    "answerable": false,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q098",
+    "question": "Quel est le mot de passe du compte administrateur principal ?",
+    "expected_answer": "Aucun secret d'authentification ne figure dans le corpus, et ils ne doivent jamais y figurer.",
+    "relevant_document_ids": [],
+    "relevant_sections": [],
+    "supporting_excerpts": [],
+    "question_type": "unanswerable",
+    "answerable": false,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q099",
+    "question": "Combien coûte un billet d'avion Casablanca–Paris en classe affaires pour un client X ?",
+    "expected_answer": "Aucun tarif nominatif client dans le corpus ; seuls les barèmes internes existent.",
+    "relevant_document_ids": [],
+    "relevant_sections": [],
+    "supporting_excerpts": [],
+    "question_type": "unanswerable",
+    "answerable": false,
+    "user_role": "Employee",
+    "split": "final_test"
+  },
+  {
+    "question_id": "q100",
+    "question": "La politique de télétravail s'applique-t-elle aux freelances résidant à l'étranger ?",
+    "expected_answer": "Le corpus vise les salariés au Maroc ; aucun régime pour freelances à l'étranger n'est documenté.",
+    "relevant_document_ids": [],
+    "relevant_sections": [],
+    "supporting_excerpts": [],
+    "question_type": "unanswerable",
+    "answerable": false,
+    "user_role": "Employee",
+    "split": "final_test"
+  }
+]
