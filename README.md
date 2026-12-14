@@ -53,7 +53,7 @@ flowchart LR
 ## Quickstart (Docker — recommended)
 
 ```powershell
-git clone <your-repo-url> enterprise-rag
+git clone https://github.com/HibaBenahlal/enterprise-rag.git
 cd enterprise-rag
 Copy-Item .env.example .env   # adjust values if needed (no key required)
 docker compose up --build
